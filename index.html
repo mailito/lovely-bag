@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lovely Bag</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Lovely Bag</h1>
+    </header>
+
+
+    <div class="carrito-burbuja">
+        🛒<span class="carrito-count">0</span>
+    </div>
+
+    <div id="contenedor-carrito">
+        <h3>Tu carrito</h3>
+        <div id="lista-carrito"></div>
+        <p id="total-carrito">Total: $0</p>
+    </div>
+
+    <div class="menu">
+        <div class="categorias">
+            <span>Carteras</span>
+            <span>|</span>
+            <span>Morral</span>
+            <span>|</span>
+            <span>Bolso</span>
+            <span>|</span>
+            <span>Billetera</span>
+        </div>
+
+        <div class="busqueda">
+            <input type="text" placeholder="Busca un nombre o categoría">
+        </div>
+    </div>
+    
+    <section class="titulo">
+        <h2>Nueva Colección</h2>
+    </section>
+
+    <div class="carrusel">
+        <div class="contenedor">
+            <img src="./Img/Carrusel/edit_cartera azul.jpg"alt="imagen">
+            <img src="./Img/Carrusel/edit_negro,blancoygris.jpg"alt="imagen">
+            <img src="./Img/Carrusel/edit_negros y café.jpg"alt="imagen">
+            <img src="./Img/Carrusel/edit_cartera blanca.jfif"alt="imagen">
+            <img src="./Img/Carrusel/edit_morral café.jfif"alt="imagen">
+            <img src="./Img/Carrusel/ChatGPT Image 20 abr 2026, 00_06_59.png"alt="imagen">
+        </div>
+
+    </div>
+    
+    <section class="titulo">
+        <h2>Productos más vendidos</h2>
+    </section>
+
+    <div class="cards-container">
+
+        <div class="card Producto">
+            <img src="./Img/caretra café.png" alt="Imagen">
+            <h2>Bolso Elegante Café</h2>
+            <p>Bolso clásico en tono café con detalles delicados y correa ajustable. Perfecto para un look elegante y diario.</p>
+            <p class="precio">89900</p>
+
+            <a href="#" class="agregar-carrito" data-id="1">
+                <button class="btn">Agregar al carrito</button>
+            </a>
+        </div>
+
+        <div class="card Producto">
+            <img src="./Img/caretra vino tinto.jpg" alt="Imagen">
+            <h2>Bolso Vino Tinto</h2>
+            <p>Diseño acolchado moderno con acabado sofisticado. Ideal para ocasiones especiales o salidas.</p>
+            <p class="precio">95900</p>
+
+            <a href="#" class="agregar-carrito" data-id="2">
+                <button class="btn">Agregar al carrito</button>
+            </a>
+        </div>
+
+        <div class="card Producto">
+            <img src="./Img/cartera negra.jpg" alt="Imagen">
+            <h2>Bolso Negro Ejecutivo</h2>
+            <p>Bolso amplio y elegante con diseño estructurado. Perfecto para trabajo o uso diario.</p>
+            <p class="precio">99900
+            </p>
+
+            <a href="#" class="agregar-carrito" data-id="3">
+                <button class="btn">Agregar al carrito</button>
+            </a>
+        </div>
+
+        <div class="card Producto">
+            <img src="./Img/morral negro.webp" alt="Imagen">
+            <h2>Morral Negro Casual</h2>
+            <p>Morral práctico y moderno con varios compartimentos. Ideal para llevar todo con comodidad y estilo.</p>
+            <p class="precio">79900</p>
+
+            <a href="#" class="agregar-carrito" data-id="4">
+                <button class="btn">Agregar al carrito</button>
+            </a>
+        </div>
+
+        <div class="card Producto">
+            <img src="./Img/morral blanco.jfif" alt="Imagen">
+            <h2>Morral Blanco Moderno</h2>
+            <p>Diseño minimalista en color blanco con acabado elegante. Perfecto para outfits frescos y modernos.</p>
+            <p class="precio">79900</p>
+
+            <a href="#" class="agregar-carrito" data-id="4">
+                <button class="btn">Agregar al carrito</button>
+            </a>
+        </div>
+
+    </div>
+
+    <section class="info">
+        <p>
+            Lovely Bag es una tienda especializada en bolsos modernos y de alta calidad, con diseños que combinan elegancia, estilo y funcionalidad. Nuestro objetivo es ayudarte a encontrar el bolso ideal para cada ocasión, resaltando tu personalidad y acompañando tu día a día. Ofrecemos variedad, tendencia y un servicio confiable pensado para ti.
+            Lovely Bag — Elegancia que te acompaña.
+        </p>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+
+            <h3>Lovely Bag</h3>
+            <p>Elegancia que te acompaña</p>
+
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Medellín, Colombia</p>
+                <p><i class="fas fa-phone"></i> +57 320 710 6250</p>
+                <p><i class="fas fa-envelope"></i> lovelybag@email.com</p>
+            </div>
+
+            <div class="footer-redes">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <p class="copy">© 2026 Lovely Bag - Todos los derechos reservados</p>
+
+        </div>
+    </footer>
+
+</body>
+<script src="./js/index.js"></script>
+
+</html>

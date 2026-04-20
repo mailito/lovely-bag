@@ -1,0 +1,289 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+
+header {
+  background-color: #e8bcbc;
+  text-align: center;
+  padding: 12px;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.categorias {
+  display: flex;
+  gap: 20px;
+  font-weight: 600;
+}
+
+.busqueda input {
+  padding: 15px 15px;
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+  background-color: #f0dede;
+}
+
+
+.carrito-burbuja {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #c9abab;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.carrito-count {
+  background: white;
+  color: #e8bcbc;
+  border-radius: 50%;
+  padding: 3px 8px;
+  font-size: 12px;
+  position: absolute;
+  top: -5px;
+  right: -5px;
+}
+
+
+#contenedor-carrito {
+  display: none;
+  position: fixed;
+  right: 20px;
+  bottom: 80px;
+  width: 300px;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.item-carrito img {
+  width: 50px;
+  border-radius: 10px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.item-info p {
+  margin: 0;
+  color: black;
+  font-weight: bold;
+}
+
+.cantidad {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cantidad button {
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #e8bcbc;
+  color: white;
+}
+
+
+.carrito-burbuja i {
+  font-size: 20px;
+}
+
+
+.eliminar i {
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.eliminar i:hover {
+  transform: scale(1.2);
+}
+
+.carrusel {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.contenedor {
+  display: flex;
+  width: 600%;
+  height: 100%;
+  animation: deslizar 9s infinite;
+}
+
+.contenedor img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@keyframes deslizar {
+  0% { margin-left: 0%; }
+  15% { margin-left: 0%; }
+
+  16% { margin-left: -100%; }
+  31% { margin-left: -100%; }
+
+  32% { margin-left: -200%; }
+  47% { margin-left: -200%; }
+
+  48% { margin-left: -300%; }
+  63% { margin-left: -300%; }
+
+  64% { margin-left: -400%; }
+  79% { margin-left: -400%; }
+
+  80% { margin-left: -500%; }
+  95% { margin-left: -500%; }
+
+  100% { margin-left: 0%; }
+}
+
+
+.titulo {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.titulo h2 {
+  font-weight: 600;
+}
+
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.card {
+  width: 200px;
+  padding: 15px;
+  border-radius: 15px;
+  background-color: white;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+.card h2 {
+  margin: 10px 0;
+}
+
+
+.precio {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+}
+
+
+.btn {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #e8bcbc;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.btn:active {
+  background-color: #d19c9c;
+  transform: scale(0.95);
+}
+
+.info {
+  background-color: #e8bcbc;
+  margin: 20px;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+.footer h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+}
+
+.footer-redes {
+  margin: 15px 0;
+}
+
+.footer-redes a {
+  color: #ffb6c1;
+  margin: 0 10px;
+  font-size: 20px;
+}
+
+.footer-redes a:hover {
+  color: white;
+}
+
+.copy {
+  font-size: 12px;
+  color: #aaa;
+}
+
